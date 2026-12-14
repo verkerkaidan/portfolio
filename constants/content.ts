@@ -63,10 +63,10 @@ export interface Content {
 export const PROJECT_LINKS = {
   HOBBITON: "https://github.com/verkerkaidan/school-project-hobbiton",
   KOBO: "https://github.com/verkerkaidan/kobo-dynamic-screensaver",
-  KNKF: "https://github.com/verkerkaidan/knkf-notifier",
   MEDITATION: "https://github.com/verkerkaidan/school-project-meditation-app",
   PORTFOLIO: "https://github.com/verkerkaidan/portfolio",
   FORTIUS: "https://lskvfortius.nl",
+  CANDLENOTE: "https://candlenote.app",
 };
 
 export const ORG_LINKS = {
@@ -137,6 +137,15 @@ export const en: Content = {
   projectsHeader: "Projects",
   projects: [
     {
+      title: "Candlenote",
+      meta: "Personal project · Nov 2026",
+      description:
+        "An iPhone app that reminds you of birthdays in time and suggests gift ideas based on someone’s hobbies and your budget, with real products you can order right away. Works offline with no account: everything stays on your phone, with encrypted backups. Live on the App Store in the Netherlands and Belgium.",
+      tags: ["React Native", "Expo", "TypeScript", "SQLite"],
+      href: PROJECT_LINKS.CANDLENOTE,
+      linkLabel: "Visit website",
+    },
+    {
       title: "Hobbiton",
       meta: "School project · 2025/2026",
       description:
@@ -162,15 +171,6 @@ export const en: Content = {
       tags: ["WordPress", "Figma", "SEO"],
       href: PROJECT_LINKS.FORTIUS,
       linkLabel: "Visit website",
-    },
-    {
-      title: "KNKF Notifier",
-      meta: "Personal project · Nov 2025",
-      description:
-        "The KNKF powerlifting calendar has no way to subscribe to new competitions, so I built a scraper that detects added, removed and changed competitions and emails me about them. Includes a web calendar with filters.",
-      tags: ["Python", "Next.js", "Supabase", "GitHub Actions"],
-      href: PROJECT_LINKS.KNKF,
-      linkLabel: "View on GitHub",
     },
     {
       title: "Meditation App",
@@ -284,6 +284,15 @@ export const nl: Content = {
   projectsHeader: "Projecten",
   projects: [
     {
+      title: "Candlenote",
+      meta: "Persoonlijk project · nov 2026",
+      description:
+        "Een iPhone-app die je op tijd herinnert aan verjaardagen en cadeau-ideeën voorstelt op basis van iemands hobby’s en je budget, met echte producten die je meteen kunt bestellen. Werkt offline en zonder account: alles blijft op je telefoon, met versleutelde back-ups. Live in de App Store in Nederland en België.",
+      tags: ["React Native", "Expo", "TypeScript", "SQLite"],
+      href: PROJECT_LINKS.CANDLENOTE,
+      linkLabel: "Bezoek website",
+    },
+    {
       title: "Hobbiton",
       meta: "Schoolproject · 2025/2026",
       description:
@@ -309,15 +318,6 @@ export const nl: Content = {
       tags: ["WordPress", "Figma", "SEO"],
       href: PROJECT_LINKS.FORTIUS,
       linkLabel: "Bezoek website",
-    },
-    {
-      title: "KNKF Notifier",
-      meta: "Persoonlijk project · nov 2025",
-      description:
-        "De KNKF-powerliftingkalender biedt geen manier om je aan te melden voor nieuwe wedstrijden, dus bouwde ik een scraper die toegevoegde, verwijderde en gewijzigde wedstrijden herkent en me daarover mailt. Met een webkalender met filters.",
-      tags: ["Python", "Next.js", "Supabase", "GitHub Actions"],
-      href: PROJECT_LINKS.KNKF,
-      linkLabel: "Bekijk op GitHub",
     },
     {
       title: "Meditatie-app",
