@@ -67,6 +67,7 @@ export const PROJECT_LINKS = {
   MEDITATION: "https://github.com/verkerkaidan/school-project-meditation-app",
   PORTFOLIO: "https://github.com/verkerkaidan/portfolio",
   FORTIUS: "https://lskvfortius.nl",
+  CANDLENOTE: "https://candlenote.app",
 };
 
 export const ORG_LINKS = {
@@ -136,6 +137,15 @@ export const en: Content = {
   ],
   projectsHeader: "Projects",
   projects: [
+    {
+      title: "Candlenote",
+      meta: "Personal project · Nov 2026",
+      description:
+        "An iPhone app that reminds you of birthdays in time and suggests gift ideas based on someone’s hobbies and your budget, with real products you can order right away. Works offline with no account: everything stays on your phone, with encrypted backups. Live on the App Store in the Netherlands and Belgium.",
+      tags: ["React Native", "Expo", "TypeScript", "SQLite"],
+      href: PROJECT_LINKS.CANDLENOTE,
+      linkLabel: "Visit website",
+    },
     {
       title: "Hobbiton",
       meta: "School project · 2025/2026",
@@ -283,6 +293,15 @@ export const nl: Content = {
   ],
   projectsHeader: "Projecten",
   projects: [
+    {
+      title: "Candlenote",
+      meta: "Persoonlijk project · nov 2026",
+      description:
+        "Een iPhone-app die je op tijd herinnert aan verjaardagen en cadeau-ideeën voorstelt op basis van iemands hobby’s en je budget, met echte producten die je meteen kunt bestellen. Werkt offline en zonder account: alles blijft op je telefoon, met versleutelde back-ups. Live in de App Store in Nederland en België.",
+      tags: ["React Native", "Expo", "TypeScript", "SQLite"],
+      href: PROJECT_LINKS.CANDLENOTE,
+      linkLabel: "Bezoek website",
+    },
     {
       title: "Hobbiton",
       meta: "Schoolproject · 2025/2026",
