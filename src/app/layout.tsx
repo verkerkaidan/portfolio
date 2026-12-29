@@ -16,11 +16,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Aidan Verkerk — Frontend Developer",
+  title: "Aidan Verkerk — Software Developer",
   description:
-    "Portfolio of Aidan Verkerk: frontend developer (React, Next.js, TypeScript) and Computer Science student at Hogeschool Leiden.",
+    "Portfolio of Aidan Verkerk: software developer (React, Next.js, TypeScript) and Computer Science student at Hogeschool Leiden, looking for a backend graduation internship.",
   openGraph: {
-    title: "Aidan Verkerk — Frontend Developer",
+    title: "Aidan Verkerk — Software Developer",
     description:
       "React, Next.js and TypeScript developer and Computer Science student at Hogeschool Leiden.",
     type: "website",

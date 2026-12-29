@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Aidan Verkerk — Frontend Developer";
+export const alt = "Aidan Verkerk — Software Developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -23,7 +23,7 @@ export default function OpengraphImage() {
         Aidan Verkerk
       </div>
       <div style={{ fontSize: 42, color: "#62626b", marginTop: 20 }}>
-        Frontend developer · React, Next.js, TypeScript
+        Software developer · React, TypeScript, Java, Go
       </div>
     </div>,
     size,

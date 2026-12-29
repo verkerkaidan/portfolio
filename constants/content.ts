@@ -103,14 +103,14 @@ export const en: Content = {
   hero: {
     greeting: "Hi, I’m",
     name: "Aidan Verkerk",
-    role: "Frontend developer & fourth-year Computer Science student",
+    role: "Software developer & fourth-year Computer Science student",
     summary:
-      "I’m a 24-year-old student at Hogeschool Leiden. Alongside my studies I work 32 hours a week at Odido as a work-student software engineer, where I function as a junior frontend developer on the customer portals. Outside of code I’m a powerlifter and love tabletop games.",
+      "I’m a 24-year-old student at Hogeschool Leiden. Alongside my studies I work 32 hours a week at Odido as a work-student software engineer, where I function as a junior frontend developer on the customer portals. For my graduation I want to go deeper into the backend, after building services in Go and Java for a school project. Outside of code I’m a powerlifter and love tabletop games.",
     cta: "Get in touch",
     downloadCv: "Download CV",
     cvHref: "/CV_Aidan_Verkerk_EN.pdf",
     location: "Alphen aan den Rijn, the Netherlands",
-    status: "Looking for a graduation internship",
+    status: "Looking for a backend graduation internship",
   },
   experienceHeader: "Experience",
   experience: [
@@ -233,7 +233,7 @@ export const en: Content = {
   ],
   contactHeader: "Let’s talk",
   contactText:
-    "Looking for a frontend developer, or just want to say hi? Send me a message.",
+    "Looking for a backend or frontend developer, or just want to say hi? Send me a message.",
   footer: "Built with Next.js and Tailwind CSS.",
 };
 
@@ -250,14 +250,14 @@ export const nl: Content = {
   hero: {
     greeting: "Hoi, ik ben",
     name: "Aidan Verkerk",
-    role: "Frontend developer & vierdejaars Informatica student",
+    role: "Software developer & vierdejaars Informatica student",
     summary:
-      "Ik ben een 24-jarige student aan de Hogeschool Leiden. Naast mijn studie werk ik 32 uur per week bij Odido als werkstudent Software Engineer, waar ik effectief functioneer als junior frontend developer op de klantportalen. In mijn vrije tijd ben ik powerlifter en speel ik graag tabletop games.",
+      "Ik ben een 24-jarige student aan de Hogeschool Leiden. Naast mijn studie werk ik 32 uur per week bij Odido als werkstudent Software Engineer, waar ik effectief functioneer als junior frontend developer op de klantportalen. Voor mijn afstuderen wil ik dieper de backend in, na het bouwen van services in Go en Java voor een schoolproject. In mijn vrije tijd ben ik powerlifter en speel ik graag tabletop games.",
     cta: "Neem contact op",
     downloadCv: "Download CV",
     cvHref: "/CV_Aidan_Verkerk_NL.pdf",
     location: "Alphen aan den Rijn, Nederland",
-    status: "Op zoek naar een afstudeerstage",
+    status: "Op zoek naar een afstudeerstage in de backend",
   },
   experienceHeader: "Ervaring",
   experience: [
@@ -380,6 +380,6 @@ export const nl: Content = {
   ],
   contactHeader: "Laten we praten",
   contactText:
-    "Op zoek naar een frontend developer, of gewoon hallo zeggen? Stuur me een bericht.",
+    "Op zoek naar een backend of frontend developer, of gewoon hallo zeggen? Stuur me een bericht.",
   footer: "Gebouwd met Next.js en Tailwind CSS.",
 };
