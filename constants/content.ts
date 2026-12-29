@@ -82,10 +82,10 @@ export const CONTACT = {
 };
 
 const skillItems = {
-  frontend: ["React", "Next.js", "TypeScript"],
+  frontend: ["React", "Next.js", "React Native (Expo)", "TypeScript"],
   backend: ["Java (Spring Boot)", "Go"],
   infra: ["Docker"],
-  data: ["PostgreSQL", "Grafana"],
+  data: ["PostgreSQL", "SQLite", "Grafana"],
   tooling: ["Git", "GitHub"],
   ai: ["Claude Code", "Cowork"],
 };
@@ -197,7 +197,10 @@ export const en: Content = {
     { label: "Frontend", items: skillItems.frontend },
     { label: "Backend", items: [skillItems.backend[0], "Go (basic)"] },
     { label: "Infrastructure", items: ["Docker (basic)"] },
-    { label: "Data & observability", items: ["PostgreSQL", "Grafana (basic)"] },
+    {
+      label: "Data & observability",
+      items: ["PostgreSQL", "SQLite", "Grafana (basic)"],
+    },
     { label: "Tooling", items: skillItems.tooling },
     { label: "AI", items: [...skillItems.ai, "other AI technologies"] },
     {
@@ -344,7 +347,10 @@ export const nl: Content = {
     { label: "Frontend", items: skillItems.frontend },
     { label: "Backend", items: [skillItems.backend[0], "Go (basis)"] },
     { label: "Infrastructuur", items: ["Docker (basis)"] },
-    { label: "Data & observability", items: ["PostgreSQL", "Grafana (basis)"] },
+    {
+      label: "Data & observability",
+      items: ["PostgreSQL", "SQLite", "Grafana (basis)"],
+    },
     { label: "Tooling", items: skillItems.tooling },
     { label: "AI", items: [...skillItems.ai, "andere AI-technologieën"] },
     {
